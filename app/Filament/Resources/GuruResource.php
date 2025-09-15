@@ -21,6 +21,8 @@ class GuruResource extends Resource
 
     protected static ?string $navigationGroup = 'Manajemen Pengguna Airlangga';
 
+    protected static ?string $pluralModelLabel = 'DATA GURU AIRLANGGA';
+
         public static function getNavigationBadge(): ?string
     {
         return static::getModel()::count();

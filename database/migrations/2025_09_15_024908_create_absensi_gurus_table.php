@@ -13,7 +13,14 @@ return new class extends Migration
     {
         Schema::create('absensi_gurus', function (Blueprint $table) {
             $table->id();
+            $table->foreignId('guru_id')->constrained('gurus')->onDelete('cascade');
+            $table->date('tanggal');
+            $table->time('jam_masuk')->nullable();
+            $table->enum('status', ['hadir', 'sakit', 'izin', 'alpha']);
+            $table->text('keterangan')->nullable();
             $table->timestamps();
+
+            $table->unique(['guru_id', 'tanggal']);
         });
     }
 

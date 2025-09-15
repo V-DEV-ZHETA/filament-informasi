@@ -27,6 +27,8 @@ class UserResource extends Resource
 
     protected static ?string $navigationGroup = 'Manajemen Pengguna Airlangga';
 
+    protected static ?string $pluralModelLabel = 'DATA PENGGUNA';
+
     protected static ?string $navigationBadgeTooltip = 'Total Pengguna';
 
     public static function getNavigationBadge(): ?string

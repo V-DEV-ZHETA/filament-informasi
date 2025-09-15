@@ -14,7 +14,7 @@ class Dashboard extends BaseDashboard
 
     protected static ?string $pluralModelLabel = 'Beranda';
 
-    protected static ?string $title = 'Beranda';
+    protected static ?string $title = 'SELAMAT DATANG!!';
 
     protected function getHeaderWidgets(): array
     {
@@ -22,7 +22,7 @@ class Dashboard extends BaseDashboard
         ];
     }
         
-        public function getHeaderWidgetsColumns(): int | array
+    public function getHeaderWidgetsColumns(): int | array
     {
         return [
             'sm' => 1,

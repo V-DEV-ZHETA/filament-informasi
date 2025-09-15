@@ -22,7 +22,7 @@ class KelasResource extends Resource
 
     protected static ?string $navigationGroup = 'Manajemen Akademik Airlangga';
 
-    public static ?string $label = 'Ruang Kelas';
+    public static ?string $label = 'RUANG KELAS';
     public static function form(Form $form): Form
     {
         return $form

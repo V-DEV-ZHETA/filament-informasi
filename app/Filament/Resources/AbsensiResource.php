@@ -21,9 +21,9 @@ class AbsensiResource extends Resource
 
     protected static ?string $navigationGroup = 'Manajemen Akademik Airlangga';
 
-    protected static ?string $navigationLabel = 'Absensi';
+    protected static ?string $navigationLabel = 'Absensi Siswa';
 
-    protected static ?string $pluralModelLabel = 'Absensi';
+    protected static ?string $pluralModelLabel = 'ABSENSI SISWA';
 
     public static function getEloquentQuery(): \Illuminate\Database\Eloquent\Builder
     {

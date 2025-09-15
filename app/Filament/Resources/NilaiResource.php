@@ -12,6 +12,7 @@ use Filament\Forms\Form;
 use Filament\Resources\Resource;
 use Filament\Tables;
 use Filament\Tables\Table;
+use Filament\Tables\Columns\BadgeColumn;
 
 class NilaiResource extends Resource
 {
@@ -19,11 +20,11 @@ class NilaiResource extends Resource
 
     protected static ?string $navigationIcon = 'heroicon-o-chart-bar';
 
-    protected static ?string $navigationLabel = 'Laporan Nilai Siswa Airlangga';
+    protected static ?string $navigationLabel = 'Raport Nilai Siswa';
 
     protected static ?string $navigationGroup = 'Manajemen Akademik Airlangga';
     
-    public static ?string $label = 'Laporan Nilai Siswa';
+    public static ?string $label = 'LAPORAN NILAI SISWA ';
 
     public static function getEloquentQuery(): \Illuminate\Database\Eloquent\Builder
     {
@@ -120,8 +121,14 @@ class NilaiResource extends Resource
                     ->label('Nilai UAS'),
                 Tables\Columns\TextColumn::make('nilai_akhir')
                     ->label('Nilai Akhir'),
-                Tables\Columns\TextColumn::make('grade')
-                    ->label('Grade'),
+                BadgeColumn::make('grade')
+                    ->label('Grade')
+                    ->colors([
+                        'success' => 'A',
+                        'warning' => 'B',
+                        'secondary' => 'C',
+                        'danger' => fn ($state): bool => in_array($state, ['D', 'E']),
+                    ]),
                 Tables\Columns\TextColumn::make('created_at')
                     ->dateTime()
                     ->sortable()

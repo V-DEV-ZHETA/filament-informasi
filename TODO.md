@@ -1,2 +1,3 @@
-- [ ] Fix ImageColumn method in SiswaResource.php: Replace ->defaultUrl() with ->defaultImageUrl()
-- [ ] Fix ImageColumn method in GuruResource.php: Replace ->defaultUrl() with ->defaultImageUrl()
+# TODO: Tambahkan Color di Grade Nilai
+
+- [x] Ubah kolom grade di NilaiResource.php menjadi BadgeColumn dengan warna sesuai grade (A: success, B: warning, C: secondary, D&E: danger)

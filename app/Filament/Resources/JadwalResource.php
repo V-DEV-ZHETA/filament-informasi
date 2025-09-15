@@ -23,7 +23,7 @@ class JadwalResource extends Resource
 
     protected static ?string $navigationGroup = 'Manajemen Akademik Airlangga';
 
-    public static ?string $label = 'Jadwal Pelajaran    ';
+    public static ?string $label = 'JADWAL PELAJARAN ';
 
     public static function getEloquentQuery(): \Illuminate\Database\Eloquent\Builder
     {

@@ -22,6 +22,8 @@ class SiswaResource extends Resource
     
     protected static ?string $navigationGroup = 'Manajemen Pengguna Airlangga';
 
+    protected static ?string $pluralModelLabel = 'DATA SISWA AIRLANGGA';
+
     public static function getNavigationBadge(): ?string
     {
         return static::getModel()::count();

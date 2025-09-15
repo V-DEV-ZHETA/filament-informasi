@@ -20,7 +20,7 @@ class StatsOverview extends BaseWidget
     protected function getStats(): array
     {
         return [
-            Stat::make('Total Users', User::count())
+            Stat::make('Total Pengguna', User::count())
                 ->icon('heroicon-m-users')
                 ->color('primary')
                 ->chart([0, User::count()]),
