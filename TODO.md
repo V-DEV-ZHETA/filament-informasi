@@ -1,0 +1,2 @@
+- [ ] Fix ImageColumn method in SiswaResource.php: Replace ->defaultUrl() with ->defaultImageUrl()
+- [ ] Fix ImageColumn method in GuruResource.php: Replace ->defaultUrl() with ->defaultImageUrl()
